@@ -1,0 +1,3 @@
+X-Redaktion Zugriffstest
+Pruefcode: WOLKE-7429
+Nur synthetische Testdaten, keine X-Beitraege.
